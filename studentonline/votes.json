@@ -1,0 +1,57 @@
+{
+    "users": [
+        {
+            "username": "rishika",
+            "password": "611ff1be579a929782a03a688a198c4eae13b16f2ccf476f52d81b24dddbc780",
+            "name": "rishika puppala",
+            "phone": "9087564534",
+            "id": "223344r6"
+        },
+        {
+            "username": "keerthi",
+            "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+            "name": "keerthi k",
+            "phone": "123456786",
+            "id": "22334456"
+        }
+    ],
+    "votes": {
+        "Rohit": 1,
+        "Anjali": 1
+    },
+    "candidates": {
+        "CSE": [
+            "Akhil",
+            "Sneha",
+            "Rahul"
+        ],
+        "ECE": [
+            "Kiran",
+            "Divya",
+            "Manoj"
+        ],
+        "CSE-AIML": [
+            "Anjali",
+            "Rohit",
+            "Teja"
+        ],
+        "CSE-DS": [
+            "Varun",
+            "Meghana",
+            "Sai"
+        ]
+    },
+    "candidate_photos": {},
+    "voted_users": [
+        "rishika",
+        "keerthi"
+    ],
+    "admins": [
+        {
+            "username": "admin",
+            "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+        }
+    ],
+    "election_active": true,
+    "deadline": ""
+}
